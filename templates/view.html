@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Complaint Tracking System</title>
+    <link rel="stylesheet" href="./../static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>Digital Complaint Tracking System</h1>
+            <p class="subtitle">
+                Register and track complaints efficiently through our online platform.
+            </p>
+            <div class="tab">
+                        <table border="2">
+                            <thead>
+                                <tr>
+                                    <th>Complaint No</th>
+                                    <th>Complaint Type</th>
+                                    <th>Description</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                </tr>
+
+                            </thead>
+                            <tbody>
+                                {% for c in projecttwo %}
+                                <tr>
+                                    <td>{{c[0]}}</td>
+                                    <td>{{c[1]}}</td>
+                                    <td>{{c[2]}}</td>
+                                    <td>{{c[3]}}</td>
+                                    <td>{{c[4]}}</td>
+                                    <td>
+                                        <a href="/delete/{{c[0]}}" class="del">Delete</a>
+                                        <a href="/edit/{{c[0]}}" class="edit">Edit</a>
+                                    </td>
+
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+
+
+
+                        </table>
+
+
+
+                    </div>
+
+            
+
+               
+            
+        </div>
+    </div>
+
+</body>
+
+</html>

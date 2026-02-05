@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Complaint Tracking System</title>
+    <link rel="stylesheet" href="./../static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>Digital Complaint Tracking System</h1>
+            <p class="subtitle">
+                Register and track complaints efficiently through our online platform.
+            </p>
+            <div class="form">
+                <form action="../update" method="post">
+                    <table>
+                        <tr>
+                            <td>Complaint ID</td>
+                            <td><input type="text" name="cid" value="{{item[0]}}" readonly></td>
+                        </tr>
+                        <tr>
+                            <td>Complaint Type</td>
+                            <td>
+                                <select name="ctype" id="ctype" value="{{item[1]}}">
+                                    <option value="">--select type--</option>
+                                    <option value="water issue">water issue</option>
+                                    <option value="Electricity issue">Electricity issue</option>
+                                    <option value="plumbing issue">plumbing issue</option>
+                                    <option value="carpentry issue">carpentry issue</option>
+                                    <option value="Garbage issue">Garbage issue</option>
+                                    <option value="Maintenance issue">Maintenance issue</option>
+                                    <option value="Internet issue">Internet issue</option>
+                                    <option value="Security issue">Security issue</option>
+
+                                </select>
+
+
+                            </td>
+
+                        </tr>
+                        <tr>
+                            <td>Description</td>
+                            <td><input type="text" name="cdes" value="{{item[2]}}"></td>
+                        </tr>
+                        <tr>
+                            <td>priority</td>
+                            <td>
+                                <select name="cpriority" id="cpriority" value="{{item[3]}}">
+                                    <option value="">--select priority--</option>
+                                    <option value="low">low</option>
+                                    <option value="medium">medium</option>
+                                    <option value="High">High</option>
+
+                                </select>
+
+
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Status</td>
+                            <td>
+                                <select name="status" id="status" value="{{item[4]}}">
+                                    <option value="">--select status--</option>
+                                    <option value="open">open</option>
+                                    <option value="In progress">In progress</option>
+                                    <option value="Closed">Closed</option>
+
+                                </select>
+
+
+                            </td>
+
+                        </tr>
+
+
+
+                        
+                        <tr>
+                            <td></td>
+                            <td><input type="submit" name="update" value="update"></td>
+                        </tr>
+
+
+
+
+                    </table>
+
+
+
+
+                </form>
+
+
+
+
+            </div>
+
+
+
+
+
+        </div>
+    </div>
+
+</body>
+
+</html>
